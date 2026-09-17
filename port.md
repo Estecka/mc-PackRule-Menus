@@ -34,3 +34,7 @@ Current master
 ## 26.2
 - `MinecraftClient::setScreen` was renamed to `setScreenAndShow`
 - `MinecraftClient.gui.getChat()` is now nested in `.gui.hud.getChat()`
+
+## 26.3
+- The Layout of the Option Screen changed; injection point changed.
+- `WorldOptionsScreen` was moved to a different package.

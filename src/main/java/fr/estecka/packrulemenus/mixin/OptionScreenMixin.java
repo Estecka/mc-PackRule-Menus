@@ -10,7 +10,7 @@ import com.llamalad7.mixinextras.sugar.Local;
 import fr.estecka.packrulemenus.DatapackHandler;
 import net.minecraft.client.gui.layouts.GridLayout;
 import net.minecraft.client.gui.screens.Screen;
-import net.minecraft.client.gui.screens.options.WorldOptionsScreen;
+import net.minecraft.client.gui.screens.WorldOptionsScreen;
 
 
 @Unique
@@ -21,7 +21,7 @@ extends Screen
 	private OptionScreenMixin(){ super(null); }
 
 	@Inject(
-		method = "init",
+		method = "generalOptions",
 		at = @At(
 			value = "INVOKE",
 			ordinal = 2,

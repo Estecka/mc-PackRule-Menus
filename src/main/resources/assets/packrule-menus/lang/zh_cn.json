@@ -10,15 +10,15 @@
 	"packrulemenus.config.buttonlocation.options_header.tooltip": "The menu buttons will be inserted right below the Difficulty button in the Options menu.\n\nIf this option causes overlap with another mod's buttons, please report the issue to *the other mod*.",
 	"packrulemenus.gui.main.title": "数据包菜单",
 	"packrulemenus.gui.worldoptions.title": "世界选项",
-	"packrulemenus.gui.disabled.cheatsdisabled": "Commands are disabled in this world.",
-	"packrulemenus.gui.disabled.noworld": "No local world running.",
+	"packrulemenus.gui.disabled.cheatsdisabled": "此世界未启用命令。",
+	"packrulemenus.gui.disabled.noworld": "当前没有正在运行的本地世界。",
 	"packrulemenus.warning.featureflag.title": "实验性功能",
 	"packrulemenus.warning.featureflag.message": "You are attempting to enable or disable one or more feature flags. Restarting the world is required to apply those changes.",
-	"packrulemenus.warning.featureflag.checkbox": "I know what I'm doing; exit the world now.",
+	"packrulemenus.warning.featureflag.checkbox": "我知道自己在做什么，立即退出世界。",
 	"packrulemenus.warning.packConfirmation.title": "重新加载数据包",
 	"packrulemenus.warning.packConfirmation.message": "Reload using the selected datapack ? \n\nNote that since MC 1.21, some datapacks may require a world restart in order to take effect.",
 	"packrulemenus.warning.packConfirmation.checkbox": "(Optional) Exit the world before reloading.",
 	"packrulemenus.warning.vanillapack.title": "原版数据包",
 	"packrulemenus.warning.vanillapack.message": "You are attempting to disable the Vanilla Datapack. THIS IS VERY LIKELY TO BREAK THE WORLD. Are you REALLY SURE you want to proceed?",
-	"packrulemenus.warning.vanillapack.checkbox": "I am ready to face the consequences."
+	"packrulemenus.warning.vanillapack.checkbox": "我已准备好承担后果。"
 }

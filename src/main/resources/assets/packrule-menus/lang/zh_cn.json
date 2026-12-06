@@ -3,7 +3,7 @@
 	"packrulemenus.config.askPackConfirmation.tooltip": "同时还会提供正常重新加载世界的选项。",
 	"packrulemenus.config.buttonlocation": "按钮位置",
 	"packrulemenus.config.buttonlocation.none": "无",
-	"packrulemenus.config.buttonlocation.none.tooltip": "The menu buttons will only be accessible via ModMenu",
+	"packrulemenus.config.buttonlocation.none.tooltip": "菜单按钮将仅可通过 Mod Menu 访问。",
 	"packrulemenus.config.buttonlocation.options_body": "选项菜单主体",
 	"packrulemenus.config.buttonlocation.options_body.tooltip": "The menu buttons will be lower below the Options menu header.\n\nThis may work around issues caused by other mods' buttons.",
 	"packrulemenus.config.buttonlocation.options_header": "选项菜单顶部",
@@ -17,7 +17,7 @@
 	"packrulemenus.warning.featureflag.checkbox": "我知道自己在做什么，立即退出世界。",
 	"packrulemenus.warning.packConfirmation.title": "重新加载数据包",
 	"packrulemenus.warning.packConfirmation.message": "Reload using the selected datapack ? \n\nNote that since MC 1.21, some datapacks may require a world restart in order to take effect.",
-	"packrulemenus.warning.packConfirmation.checkbox": "(Optional) Exit the world before reloading.",
+	"packrulemenus.warning.packConfirmation.checkbox": "（可选）重新加载前退出世界。",
 	"packrulemenus.warning.vanillapack.title": "原版数据包",
 	"packrulemenus.warning.vanillapack.message": "You are attempting to disable the Vanilla Datapack. THIS IS VERY LIKELY TO BREAK THE WORLD. Are you REALLY SURE you want to proceed?",
 	"packrulemenus.warning.vanillapack.checkbox": "我已准备好承担后果。"

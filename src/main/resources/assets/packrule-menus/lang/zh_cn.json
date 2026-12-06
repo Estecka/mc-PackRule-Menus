@@ -1,6 +1,6 @@
 {
-	"packrulemenus.config.askPackConfirmation": "Always ask for confirmation before reloading datapacks.",
-	"packrulemenus.config.askPackConfirmation.tooltip": "This will also give you the option to restart the world gracefully.",
+	"packrulemenus.config.askPackConfirmation": "始终在重新加载数据包前询问确认。",
+	"packrulemenus.config.askPackConfirmation.tooltip": "同时还会提供正常重新加载世界的选项。",
 	"packrulemenus.config.buttonlocation": "Buttons Location",
 	"packrulemenus.config.buttonlocation.none": "None",
 	"packrulemenus.config.buttonlocation.none.tooltip": "The menu buttons will only be accessible via ModMenu",

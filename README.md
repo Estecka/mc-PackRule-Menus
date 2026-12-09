@@ -1,3 +1,6 @@
+> [!NOTE]
+> 
+> **Starting MC 26.1, this mod no longer provides a gamerules menu, in favor of vanilla's implementation. The mod now provides only a datapack menu.**
 # Data-Pack / Game-Rule Menus
 
 Takes the titular menus from the World-Creation menu, and makes them available from already created singleplayer worlds.
